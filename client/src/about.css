@@ -1,0 +1,897 @@
+.about-page {
+  --about-ivory: #faf7f1;
+  --about-blush: #f0e2dc;
+  --about-sage: #e6e9df;
+  --about-ink: #303633;
+  --about-muted: #716e67;
+  color: var(--about-ink);
+  overflow: hidden;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 500;
+}
+
+.about-page h2 {
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.16;
+  letter-spacing: -1.2px;
+}
+
+.about-hero {
+  min-height: 620px;
+  padding: 75px max(9%, calc((100vw - 1200px) / 2));
+  display: grid;
+  grid-template-columns: 1fr 0.92fr;
+  align-items: center;
+  gap: 7%;
+  background: var(--about-ivory);
+}
+
+.about-hero-copy {
+  max-width: 580px;
+  position: relative;
+  z-index: 1;
+}
+
+.about-hero h1 {
+  max-width: 610px;
+  margin: 24px 0;
+  font-size: clamp(54px, 6.4vw, 82px);
+  line-height: 1.03;
+  letter-spacing: -2.7px;
+}
+
+.about-hero-copy > p,
+.about-meaning-copy > p,
+.about-section-heading > p,
+.about-philosophy-copy > p,
+.about-mission-card > p,
+.about-value > p,
+.about-promise-inner > p {
+  color: var(--about-muted);
+  line-height: 1.95;
+  font-size: 15px;
+}
+
+.about-hero-copy > p {
+  max-width: 520px;
+}
+
+.about-scroll-link,
+.about-secondary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #806b5e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.about-scroll-link {
+  margin-top: 21px;
+}
+
+.about-hero-visual {
+  position: relative;
+  min-height: 430px;
+  display: grid;
+  place-items: center;
+}
+
+.about-hero-sun {
+  position: absolute;
+  width: min(34vw, 380px);
+  aspect-ratio: 1;
+  top: 0;
+  right: 3%;
+  border-radius: 50%;
+  background: #e9cfc5;
+}
+
+.about-image,
+.about-art {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-image-hero {
+  position: relative;
+  width: min(82%, 405px);
+  height: 405px;
+  border-radius: 48% 48% 5px 5px;
+  z-index: 1;
+}
+
+.about-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #efe3da;
+  color: #967666;
+}
+
+.about-art svg {
+  width: 36%;
+  height: auto;
+  stroke-width: 0.8;
+}
+
+.about-art-hero {
+  width: min(82%, 405px);
+  height: 405px;
+  border-radius: 48% 48% 5px 5px;
+  background: #eee1d8;
+  z-index: 1;
+}
+
+.about-art-orbit {
+  position: absolute;
+  width: 67%;
+  aspect-ratio: 1;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  opacity: 0.45;
+}
+
+.about-art-caption {
+  position: absolute;
+  bottom: 23px;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.about-hero-note,
+.about-image-note {
+  position: absolute;
+  z-index: 2;
+  color: #756054;
+  font-size: 9px;
+  line-height: 1.8;
+  letter-spacing: 2px;
+}
+
+.about-hero-note {
+  right: -3%;
+  bottom: 22px;
+}
+
+.about-meaning {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 115px 7%;
+  display: grid;
+  grid-template-columns: 0.92fr 1fr;
+  align-items: center;
+  gap: 11%;
+}
+
+.about-meaning-image {
+  height: 470px;
+  position: relative;
+}
+
+.about-image-meaning,
+.about-art-meaning {
+  width: 100%;
+  height: 100%;
+  border-radius: 48% 48% 4px 4px;
+}
+
+.about-art-meaning {
+  background: #e7e9df;
+  color: #7d8b72;
+}
+
+.about-image-note {
+  left: -26px;
+  bottom: 24px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.about-meaning-copy h2 {
+  margin: 22px 0;
+}
+
+.about-meaning-copy > p {
+  max-width: 525px;
+}
+
+.about-lotus-mark {
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #8d7465;
+  font: italic 15px "Playfair Display", Georgia, serif;
+}
+
+.about-logo-story {
+  padding: 100px max(9%, calc((100vw - 1200px) / 2));
+  background: #f3ece5;
+}
+
+.about-section-heading {
+  max-width: 780px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-section-heading h2 {
+  margin: 19px 0;
+}
+
+.about-section-heading > p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about-logo-feature {
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  gap: 8%;
+}
+
+.about-image-lotus,
+.about-art-lotus {
+  height: 490px;
+  border-radius: 48% 48% 4px 4px;
+}
+
+.about-art-lotus {
+  background: #e6d3c7;
+  color: #856957;
+}
+
+.about-logo-points {
+  display: grid;
+}
+
+.about-logo-point {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 18px;
+  padding: 25px 0;
+  border-bottom: 1px solid #ded5cb;
+}
+
+.about-logo-point:first-child {
+  border-top: 1px solid #ded5cb;
+}
+
+.about-point-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #c9b9ac;
+  border-radius: 50%;
+  color: #8e7564;
+}
+
+.about-point-number,
+.about-card-number {
+  color: #9c8170;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+
+.about-logo-point h3 {
+  margin: 7px 0;
+  font-size: 23px;
+}
+
+.about-logo-point p {
+  margin: 0;
+  color: var(--about-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.about-philosophy {
+  padding: 105px 12%;
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  align-items: center;
+  gap: 10%;
+  background: #e7e9df;
+}
+
+.about-philosophy-mark {
+  width: 235px;
+  height: 235px;
+  border: 1px solid #9fa58f;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: #74816d;
+}
+
+.about-philosophy-mark span {
+  text-align: center;
+  font-size: 8px;
+  line-height: 1.8;
+  letter-spacing: 2px;
+}
+
+.about-philosophy-copy {
+  max-width: 700px;
+}
+
+.about-philosophy-copy h2 {
+  margin: 19px 0;
+}
+
+.about-philosophy-copy > p {
+  max-width: 650px;
+}
+
+.about-philosophy-copy ul {
+  margin: 26px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.about-philosophy-copy li {
+  padding: 9px 13px;
+  border: 1px solid #c5cabb;
+  border-radius: 30px;
+  color: #596552;
+  font-size: 11px;
+}
+
+.about-mission-section,
+.about-values-section {
+  padding: 105px max(9%, calc((100vw - 1200px) / 2));
+}
+
+.about-mission-section {
+  background: #fcfaf6;
+}
+
+.about-mission-section .about-section-heading {
+  margin-bottom: 40px;
+}
+
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-mission-card {
+  min-height: 290px;
+  padding: 38px;
+  position: relative;
+  background: #f1e5df;
+}
+
+.about-mission-card h3 {
+  margin: 24px 0 12px;
+  font-size: 30px;
+}
+
+.about-mission-card > p {
+  max-width: 470px;
+}
+
+.about-mission-card > svg {
+  position: absolute;
+  right: 30px;
+  bottom: 28px;
+  color: #9a7c6e;
+}
+
+.about-vision-card {
+  background: #e9ece4;
+}
+
+.about-vision-card > svg {
+  color: #78856e;
+}
+
+.about-values-section {
+  background: var(--about-ivory);
+}
+
+.about-values-section .about-section-heading {
+  margin-bottom: 48px;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid #e7dfd7;
+  border-left: 1px solid #e7dfd7;
+}
+
+.about-value {
+  min-height: 185px;
+  padding: 28px;
+  border-right: 1px solid #e7dfd7;
+  border-bottom: 1px solid #e7dfd7;
+}
+
+.about-value > svg {
+  color: #9d7f6f;
+}
+
+.about-value h3 {
+  margin: 16px 0 7px;
+  font-size: 21px;
+}
+
+.about-value > p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.about-promise {
+  padding: 105px 8%;
+  background: #f0e2dc;
+  text-align: center;
+}
+
+.about-promise-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-promise-flower {
+  display: block;
+  margin: 0 auto 20px;
+  color: #9b7c6e;
+}
+
+.about-promise-inner h2 {
+  margin: 19px auto;
+  max-width: 750px;
+}
+
+.about-promise-inner > p {
+  max-width: 570px;
+  margin: 0 auto;
+}
+
+.about-promise-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.about-promise-actions .button {
+  min-height: 48px;
+}
+
+.about-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 650ms ease, transform 650ms ease;
+}
+
+.about-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.admin-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.about-editor-status {
+  max-width: 900px;
+  padding: 14px 18px;
+  background: #eee4dc;
+  color: #625e5b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.about-editor-form {
+  display: grid;
+  gap: 20px;
+}
+
+.about-editor-section {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 30px;
+  border: 1px solid #eee5de;
+  background: #fffaf6;
+}
+
+.about-editor-section > h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+  font: 500 26px "Playfair Display", Georgia, serif;
+}
+
+.about-editor-field {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  color: #494943;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.about-editor-field input,
+.about-editor-field textarea {
+  width: 100%;
+  min-height: 45px;
+  padding: 12px;
+  border: 1px solid #ded4cd;
+  border-radius: 2px;
+  outline-color: #b98778;
+  background: #fff;
+  color: #343630;
+  font: 400 13px/1.6 "DM Sans", sans-serif;
+  resize: vertical;
+}
+
+.about-editor-field textarea {
+  min-height: 105px;
+}
+
+.about-editor-image,
+.about-editor-rows {
+  grid-column: 1 / -1;
+}
+
+.about-editor-image {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px 20px;
+  padding: 18px;
+  border: 1px solid #e9dfd8;
+  background: #faf7f1;
+}
+
+.about-editor-image b {
+  font-size: 13px;
+}
+
+.about-editor-image p {
+  margin: 5px 0 0;
+  color: #716e67;
+  font-size: 11px;
+}
+
+.about-editor-image img {
+  grid-row: span 2;
+  grid-column: 2;
+  width: 115px;
+  height: 85px;
+  object-fit: cover;
+}
+
+.about-upload-button {
+  position: relative;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid #b9aaa0;
+  color: #343630;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.about-upload-button input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.about-upload-button:focus-within {
+  outline: 2px solid #b98778;
+  outline-offset: 3px;
+}
+
+.about-editor-rows {
+  min-width: 0;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #e9dfd8;
+}
+
+.about-editor-rows legend {
+  padding: 0 8px;
+  color: #494943;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.about-editor-row {
+  display: grid;
+  grid-template-columns: 32px repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee5de;
+}
+
+.about-editor-row:last-child {
+  border-bottom: 0;
+}
+
+.about-editor-row-number {
+  padding-top: 12px;
+  color: #9c8170;
+  font-size: 10px;
+}
+
+.about-editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 10px 0 25px;
+}
+
+.about-editor-actions .button {
+  border: 0;
+  cursor: pointer;
+}
+
+.about-editor-actions .button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+@media (max-width: 900px) {
+  .about-hero {
+    min-height: auto;
+    padding: 75px 7%;
+    gap: 3%;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(48px, 7vw, 66px);
+  }
+
+  .about-hero-visual {
+    min-height: 350px;
+  }
+
+  .about-image-hero,
+  .about-art-hero {
+    height: 330px;
+  }
+
+  .about-meaning {
+    padding: 85px 7%;
+    gap: 7%;
+  }
+
+  .about-meaning-image {
+    height: 390px;
+  }
+
+  .about-logo-story {
+    padding: 85px 7%;
+  }
+
+  .about-image-lotus,
+  .about-art-lotus {
+    height: 420px;
+  }
+
+  .about-philosophy {
+    padding: 85px 8%;
+    gap: 6%;
+  }
+
+  .about-philosophy-mark {
+    width: 190px;
+    height: 190px;
+  }
+
+  .about-mission-section,
+  .about-values-section {
+    padding: 85px 7%;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-page h2 {
+    font-size: 36px;
+  }
+
+  .about-hero {
+    padding: 65px 7% 48px;
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero h1 {
+    max-width: 520px;
+    font-size: 54px;
+  }
+
+  .about-hero-visual {
+    min-height: 335px;
+    margin-top: 10px;
+  }
+
+  .about-hero-sun {
+    width: 285px;
+    right: 9%;
+  }
+
+  .about-image-hero,
+  .about-art-hero {
+    width: min(78%, 330px);
+    height: 315px;
+  }
+
+  .about-hero-note {
+    right: 0;
+    bottom: 8px;
+  }
+
+  .about-meaning {
+    padding: 70px 8%;
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .about-meaning-image {
+    width: 85%;
+    height: 370px;
+    margin: 0 auto;
+  }
+
+  .about-logo-story {
+    padding: 72px 8%;
+  }
+
+  .about-section-heading {
+    margin-bottom: 38px;
+  }
+
+  .about-logo-feature {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-image-lotus,
+  .about-art-lotus {
+    width: 88%;
+    height: 360px;
+    margin: 0 auto;
+  }
+
+  .about-logo-point {
+    padding: 20px 0;
+  }
+
+  .about-philosophy {
+    padding: 72px 8%;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-philosophy-mark {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto;
+  }
+
+  .about-mission-section,
+  .about-values-section {
+    padding: 72px 8%;
+  }
+
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-mission-card {
+    min-height: 260px;
+    padding: 28px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-value {
+    min-height: 180px;
+    padding: 20px 16px;
+  }
+
+  .about-value h3 {
+    font-size: 19px;
+  }
+
+  .about-promise {
+    padding: 75px 8%;
+  }
+
+  .about-promise-actions,
+  .about-editor-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .about-promise-actions .button,
+  .about-promise-actions .about-secondary-link {
+    justify-content: center;
+  }
+
+  .about-editor-section {
+    padding: 22px;
+    grid-template-columns: 1fr;
+  }
+
+  .about-editor-section > h2,
+  .about-editor-image,
+  .about-editor-rows {
+    grid-column: auto;
+  }
+
+  .about-editor-row {
+    grid-template-columns: 25px 1fr;
+  }
+
+  .about-editor-row .about-editor-field {
+    grid-column: 2;
+  }
+
+  .about-editor-image {
+    grid-template-columns: 1fr;
+  }
+
+  .about-editor-image img {
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .admin-actions {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 380px) {
+  .about-hero h1 {
+    font-size: 46px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

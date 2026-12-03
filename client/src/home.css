@@ -1,0 +1,334 @@
+.home-page {
+  overflow: hidden;
+  background: var(--varam-cream);
+  color: var(--varam-chocolate);
+}
+
+.home-page h1,
+.home-page h2,
+.home-page h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+/* Hero matching AboutPage proportions & arched visual */
+.home-hero {
+  min-height: 620px;
+  padding: 75px max(9%, calc((100vw - 1200px) / 2));
+  display: grid;
+  grid-template-columns: 1.05fr 0.92fr;
+  align-items: center;
+  gap: 6%;
+  background: var(--varam-cream);
+}
+
+.home-hero-copy {
+  max-width: 590px;
+  position: relative;
+  z-index: 1;
+}
+
+.home-hero h1 {
+  margin: 22px 0;
+  font-size: clamp(50px, 6vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -1.8px;
+  color: var(--varam-chocolate);
+}
+
+.home-hero h1 em {
+  color: var(--varam-terracotta);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.home-hero-lead {
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--varam-deep-brown);
+  max-width: 520px;
+  margin: 0;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 26px;
+  margin-top: 32px;
+}
+
+.home-hero-visual {
+  position: relative;
+  min-height: 430px;
+  display: grid;
+  place-items: center;
+}
+
+.home-hero-image {
+  position: relative;
+  z-index: 1;
+  width: min(84%, 410px);
+  height: 410px;
+  object-fit: cover;
+  border-radius: 48% 48% 8px 8px;
+  border: 1px solid var(--varam-soft-border);
+  box-shadow: 0 24px 48px -30px color-mix(in srgb, var(--varam-chocolate) 45%, transparent);
+}
+
+.home-reset-fallback {
+  border: 1px solid var(--varam-soft-border);
+}
+
+.home-reset-badge {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: var(--varam-terracotta);
+}
+
+.home-reset-badge span {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Dark Affirmation & Mind-Body Section */
+.home-affirmation {
+  padding: 96px max(9%, calc((100vw - 1200px) / 2));
+}
+
+.home-affirmation-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.home-affirmation-left h2 {
+  font-size: clamp(34px, 3.8vw, 48px);
+  line-height: 1.12;
+  margin: 16px 0 18px;
+  color: var(--varam-light-cream);
+}
+
+.home-affirmation-accent {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 26px;
+  line-height: 1.35;
+  color: color-mix(in srgb, var(--varam-terracotta) 65%, var(--varam-light-cream));
+  margin: 0;
+}
+
+.home-affirmation-right {
+  display: grid;
+  gap: 20px;
+  padding-top: 12px;
+}
+
+.home-affirmation-right p {
+  font-family: var(--font-body);
+  font-size: 17.5px;
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--varam-light-cream) 86%, transparent);
+  margin: 0;
+}
+
+/* Integrative Approach & Online Therapy Section */
+.home-approach {
+  padding: 100px max(9%, calc((100vw - 1200px) / 2));
+  background: var(--varam-cream);
+}
+
+.home-approach-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.home-approach-copy h2 {
+  font-size: clamp(34px, 3.8vw, 48px);
+  line-height: 1.12;
+  margin: 16px 0 20px;
+}
+
+.home-approach-copy > p {
+  color: var(--varam-deep-brown);
+  line-height: 1.8;
+  margin: 0 0 24px;
+}
+
+.home-online-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px 22px;
+  border-radius: 12px;
+  background: var(--varam-light-cream);
+  border: 1px solid var(--varam-soft-border);
+  margin-bottom: 24px;
+}
+
+.home-online-icon {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--varam-cream);
+  border: 1px solid var(--varam-soft-border);
+  color: var(--varam-terracotta);
+}
+
+.home-online-card p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--varam-chocolate);
+}
+
+.home-approach-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.home-approach-pillars {
+  display: grid;
+  gap: 20px;
+}
+
+.home-quote-card {
+  background: var(--varam-light-cream);
+  border: 1px solid var(--varam-soft-border);
+  border-radius: 14px;
+  padding: 30px;
+  display: grid;
+  gap: 14px;
+}
+
+.home-quote-flower {
+  color: var(--varam-terracotta);
+}
+
+.home-quote-card blockquote {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--varam-chocolate);
+}
+
+.home-pillar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.home-pillar-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: var(--varam-light-cream);
+  border: 1px solid var(--varam-soft-border);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--varam-chocolate);
+}
+
+.home-pillar-list .about-point-number {
+  color: var(--varam-terracotta);
+  font-size: 11px;
+}
+
+/* Logo Story Tweaks */
+.home-logo-story {
+  background: var(--varam-cream);
+}
+
+.home-logo-subcopy {
+  margin-top: 14px;
+}
+
+.home-logo-story .about-logo-point {
+  background: var(--varam-light-cream);
+  border: 1px solid var(--varam-soft-border);
+  border-radius: 12px;
+}
+
+.home-logo-story .about-art-lotus {
+  background: var(--varam-light-cream);
+  border: 1px solid var(--varam-soft-border);
+  border-radius: 14px;
+}
+
+/* 3-Column Mission Behind the Name */
+.home-mission-section {
+  background: var(--varam-light-cream);
+}
+
+.home-mission-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.home-mission-grid .about-mission-card {
+  border-radius: 14px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.home-mission-grid .about-vision-card {
+  background: var(--varam-cream);
+}
+
+.home-promise {
+  background: var(--varam-cream);
+}
+
+@media (max-width: 980px) {
+  .home-hero,
+  .home-affirmation-inner,
+  .home-approach-grid,
+  .home-mission-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .home-hero {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+  .home-hero-visual {
+    min-height: 340px;
+  }
+
+  .home-hero-image {
+    height: 340px;
+  }
+}
+
+@media (max-width: 580px) {
+  .home-pillar-list {
+    grid-template-columns: 1fr;
+  }
+}

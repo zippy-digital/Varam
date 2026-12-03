@@ -1,0 +1,463 @@
+:root {
+  color: #40291a;
+  background: #f7e6c2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --varam-cream: #f7e6c2;
+  --varam-chocolate: #40291a;
+  --varam-deep-brown: #5a3826;
+  --varam-terracotta: #a45e35;
+  --varam-light-cream: #fff1d5;
+  --varam-soft-border: color-mix(in srgb, #5a3826 22%, transparent);
+  --about-ivory: #f7e6c2;
+  --about-blush: #fff1d5;
+  --about-sage: #fff1d5;
+  --about-ink: #40291a;
+  --about-muted: #5a3826;
+}
+
+body {
+  color: var(--varam-chocolate);
+  background: var(--varam-cream);
+}
+
+.site-header,
+.nav-links {
+  color: var(--varam-chocolate);
+  background: var(--varam-cream);
+  border-color: var(--varam-soft-border);
+}
+
+.brand-identity {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: var(--varam-terracotta);
+}
+
+.brand-identity-copy {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.brand-name {
+  color: var(--varam-chocolate);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.8px;
+}
+
+.brand-identity-copy i {
+  display: block;
+  margin-top: 0;
+  color: var(--varam-deep-brown);
+  font: italic 12px "Playfair Display", Georgia, serif;
+  letter-spacing: 2px;
+}
+
+.brand-lotus {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.2;
+}
+
+.brand-logo-image {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+.footer .brand-name,
+.footer .brand-identity-copy i {
+  color: var(--varam-light-cream);
+}
+
+.brand-mark,
+.brand i,
+.nav-links > a:not(.nav-cta):hover,
+.text-link:hover,
+.eyebrow,
+.hero h1 em,
+.hero-caption,
+.hero-plant,
+.service-number,
+.service-icon,
+.about-page .eyebrow,
+.about-page .about-lotus-mark,
+.about-page .about-point-number,
+.about-page .about-card-number,
+.about-page .about-promise-flower,
+.about-page .about-scroll-link,
+.about-page .about-secondary-link {
+  color: var(--varam-terracotta);
+}
+
+.nav-cta,
+.button-dark,
+.dark-section,
+.footer {
+  color: var(--varam-light-cream);
+  background: var(--varam-chocolate);
+}
+
+.dark-section .light,
+.footer-brand {
+  color: var(--varam-light-cream);
+}
+
+.button-light {
+  color: var(--varam-chocolate);
+}
+
+.button-dark:hover,
+.nav-cta:hover {
+  background: var(--varam-deep-brown);
+}
+
+.hero,
+.about-hero,
+.about-promise {
+  background: var(--varam-cream);
+}
+
+.services-section,
+.button-light,
+.content-panel,
+.form-card,
+.admin-panel,
+.about-mission-section,
+.about-values-section {
+  background: var(--varam-light-cream);
+}
+
+.service-card,
+.about-logo-story,
+.about-mission-card,
+.about-art,
+.about-art-hero,
+.about-art-lotus {
+  background: var(--varam-cream);
+}
+
+.about-vision-card,
+.about-philosophy,
+.about-art-meaning,
+.about-art-philosophy {
+  background: var(--varam-light-cream);
+}
+
+.quote-section,
+.notice,
+.about-art-meaning,
+.about-vision-card {
+  background: var(--varam-light-cream);
+}
+
+.sun-disc,
+.about-hero-sun {
+  background: color-mix(in srgb, var(--varam-terracotta) 24%, var(--varam-cream));
+}
+
+.hero-plant,
+.service-card,
+.content-panel,
+.form-card,
+.admin-panel,
+.about-mission-card,
+.about-logo-point,
+.about-values-grid,
+.about-value,
+.about-editor-section,
+.about-editor-image,
+.about-editor-rows {
+  border-color: var(--varam-soft-border);
+}
+
+.button-outline,
+.about-philosophy-copy li {
+  color: var(--varam-chocolate);
+  border-color: var(--varam-deep-brown);
+}
+
+.hero-copy > p,
+.narrow,
+.service-card p,
+.booking-strip p,
+.page-intro,
+.content-panel p,
+.admin-row p,
+.about-page .about-hero-copy > p,
+.about-page .about-meaning-copy > p,
+.about-page .about-section-heading > p,
+.about-page .about-philosophy-copy > p,
+.about-page .about-mission-card > p,
+.about-page .about-value > p,
+.about-page .about-promise-inner > p,
+.about-logo-point p {
+  color: var(--varam-deep-brown);
+}
+
+.dark-section > p,
+.footer p,
+.footer small {
+  color: var(--varam-light-cream);
+}
+
+.footer small,
+.admin-row {
+  border-color: var(--varam-soft-border);
+}
+
+.form-card input,
+.form-card textarea,
+.form-card select,
+.admin-add input,
+.about-editor-field input,
+.about-editor-field textarea {
+  color: var(--varam-chocolate);
+  border-color: var(--varam-deep-brown);
+  background: var(--varam-light-cream);
+  outline-color: var(--varam-terracotta);
+}
+
+.form-card [role="status"],
+.form-card [role="alert"],
+.delete-button {
+  color: var(--varam-terracotta);
+}
+
+.about-logo-point:first-child,
+.about-logo-point,
+.about-values-grid {
+  border-color: var(--varam-soft-border);
+}
+
+.about-point-icon,
+.about-philosophy-mark,
+.about-art,
+.about-hero-note,
+.about-image-note {
+  color: var(--varam-terracotta);
+}
+
+.about-point-icon,
+.about-philosophy-mark {
+  border-color: var(--varam-deep-brown);
+}
+
+.about-philosophy-copy li {
+  color: var(--varam-deep-brown);
+}
+
+.about-mission-card > svg,
+.about-vision-card > svg {
+  color: var(--varam-terracotta);
+}
+
+.about-upload-button {
+  color: var(--varam-chocolate);
+  border-color: var(--varam-deep-brown);
+}
+
+.about-editor-status {
+  color: var(--varam-chocolate);
+  background: var(--varam-light-cream);
+}
+
+.about-editor-image {
+  background: var(--varam-cream);
+}
+
+.about-editor-image p {
+  color: var(--varam-deep-brown);
+}
+
+.about-editor-rows legend,
+.about-editor-field {
+  color: var(--varam-chocolate);
+}
+
+.about-editor-row,
+.about-editor-row:last-child {
+  border-color: var(--varam-soft-border);
+}
+
+.branding-editor-section {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.branding-editor-section > h2,
+.branding-help,
+.branding-preview,
+.branding-upload,
+.branding-nav-row,
+.branding-add-link {
+  grid-column: 1 / -1;
+}
+
+.branding-help {
+  margin: -10px 0 0;
+  color: var(--varam-deep-brown);
+  font-size: 13px;
+}
+
+.branding-preview {
+  min-height: 125px;
+  padding: 18px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  background: var(--varam-cream);
+  border: 1px solid var(--varam-soft-border);
+}
+
+.branding-preview > .eyebrow {
+  width: 100%;
+}
+
+.branding-preview .brand-name {
+  font-size: 24px;
+}
+
+.branding-preview .brand-logo-image {
+  width: 52px;
+  height: 52px;
+}
+
+.branding-upload {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px 20px;
+  padding: 18px;
+  border: 1px solid var(--varam-soft-border);
+  background: var(--varam-cream);
+}
+
+.branding-upload b {
+  font-size: 13px;
+}
+
+.branding-upload p {
+  max-width: 500px;
+  margin: 5px 0 0;
+  color: var(--varam-deep-brown);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.branding-upload > img {
+  grid-row: span 2;
+  grid-column: 2;
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.branding-upload .about-upload-button {
+  grid-column: 1;
+}
+
+.branding-remove-image {
+  justify-self: start;
+  min-height: 38px;
+}
+
+.branding-nav-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--varam-soft-border);
+}
+
+.branding-nav-row select {
+  width: 100%;
+  min-height: 45px;
+  padding: 12px;
+  color: var(--varam-chocolate);
+  border: 1px solid var(--varam-deep-brown);
+  background: var(--varam-light-cream);
+  outline-color: var(--varam-terracotta);
+}
+
+.branding-delete-link {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 8px;
+}
+
+.branding-delete-link:disabled,
+.branding-add-link:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.branding-add-link {
+  justify-self: start;
+  cursor: pointer;
+}
+
+.button-outline:hover,
+.about-upload-button:hover {
+  background: var(--varam-light-cream);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .button,
+  .nav-cta,
+  .text-link,
+  .about-secondary-link,
+  .about-scroll-link {
+    transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+  }
+}
+
+@media (max-width: 640px) {
+  .branding-editor-section {
+    grid-template-columns: 1fr;
+  }
+
+  .branding-editor-section > h2,
+  .branding-help,
+  .branding-preview,
+  .branding-upload,
+  .branding-nav-row,
+  .branding-add-link {
+    grid-column: 1;
+  }
+
+  .branding-nav-row {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .branding-delete-link {
+    justify-self: start;
+  }
+
+  .branding-upload {
+    grid-template-columns: 1fr;
+  }
+
+  .branding-upload > img {
+    grid-row: auto;
+    grid-column: auto;
+  }
+}

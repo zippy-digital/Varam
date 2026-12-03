@@ -1,0 +1,208 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lora:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Lora", Georgia, serif;
+  --font-ui: "Montserrat", Arial, sans-serif;
+}
+
+body,
+.about-page {
+  font-family: var(--font-body);
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+.hero h1,
+.simple-page h1,
+.intro h2,
+.section h2,
+.dark-section h2,
+.booking-strip h2,
+.quote-section h2,
+.service-card h3,
+.admin-top h1,
+.admin-panel h2,
+.content-panel h2,
+.content-panel h3,
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+  font-family: var(--font-heading);
+}
+
+.hero h1,
+.simple-page h1,
+.about-page h1 {
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -1.5px;
+}
+
+.admin-top h1 {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.intro h2,
+.section h2,
+.dark-section h2,
+.booking-strip h2,
+.quote-section h2,
+.about-page h2 {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.8px;
+}
+
+.service-card h3,
+.about-page h3,
+.content-panel h3 {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+p,
+.narrow,
+.page-intro,
+.hero-copy > p,
+.service-card p,
+.booking-strip p,
+.content-panel p,
+.footer p,
+.dark-section > p,
+.about-page p {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.footer p,
+.notice,
+.admin-row p,
+.form-card [role="status"],
+.form-card [role="alert"],
+.about-hero-note,
+.about-image-note,
+.about-art-caption,
+.about-point-number,
+.about-card-number,
+.about-editor-status,
+.about-editor-image p {
+  font-size: 13px;
+}
+
+.site-header,
+.nav-links,
+.nav-cta,
+.button,
+button,
+.eyebrow,
+.text-link,
+.about-scroll-link,
+.about-secondary-link,
+.about-point-number,
+.about-card-number,
+.about-hero-note,
+.about-image-note,
+.about-art-caption,
+.about-editor-field,
+.about-upload-button,
+.about-editor-status,
+.about-editor-image,
+.about-editor-rows legend,
+.branding-help,
+.branding-nav-row select {
+  font-family: var(--font-ui);
+}
+
+.nav-links {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.button,
+.nav-cta {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.footer > div {
+  font-family: var(--font-ui);
+}
+
+.footer small {
+  font-family: var(--font-ui);
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.brand-identity-copy i {
+  font-family: var(--font-ui);
+}
+
+.form-card label,
+.form-card input,
+.form-card textarea,
+.form-card select,
+.admin-add input,
+.about-editor-field input,
+.about-editor-field textarea {
+  font-family: var(--font-ui);
+}
+
+@media (max-width: 800px) {
+  .hero h1,
+  .simple-page h1,
+  .about-page h1 {
+    font-size: 56px;
+  }
+
+  .intro h2,
+  .section h2,
+  .dark-section h2,
+  .booking-strip h2,
+  .quote-section h2,
+  .about-page h2 {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero h1,
+  .simple-page h1,
+  .about-page h1 {
+    font-size: 48px;
+  }
+
+  .intro h2,
+  .section h2,
+  .dark-section h2,
+  .booking-strip h2,
+  .quote-section h2,
+  .about-page h2 {
+    font-size: 36px;
+  }
+
+  .service-card h3,
+  .about-page h3,
+  .content-panel h3 {
+    font-size: 26px;
+  }
+}
